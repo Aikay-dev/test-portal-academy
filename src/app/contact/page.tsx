@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 const details = [
   {
     icon: Mail,
+    label: "Enquiries, complaints & reports",
+    value: site.email.admin,
+    href: `mailto:${site.email.admin}`,
+  },
+  {
+    icon: Mail,
     label: "Email us",
     value: site.email.general,
     href: `mailto:${site.email.general}`,

@@ -45,33 +45,21 @@ export default function TestimonialsPage() {
         <SectionHeading
           eyebrow="In their own words"
           title="Trusted by more than 300 families"
-          intro="Quotes are published with permission. Where a student is under eighteen, we identify them by year group only."
+          intro="Feedback from students and families taught by TestPortal Virtual Academy."
         />
 
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((t, i) => (
             <Reveal key={i} delay={(i % 3) * 0.07}>
               <figure className="relative flex h-full flex-col rounded-2xl border border-line bg-white p-7 shadow-card transition-shadow hover:shadow-lift">
-                {/*
-                  Placeholder badge: visible only in development, so a
-                  half-filled testimonials page cannot reach production
-                  unnoticed. Remove `placeholder: true` in lib/testimonials.ts
-                  once the real quote is in.
-                */}
-                {t.placeholder && process.env.NODE_ENV === "development" && (
-                  <span className="absolute right-4 top-4 rounded-full bg-gold px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-wider text-navy-deep">
-                    Placeholder
-                  </span>
-                )}
-
                 <Quote className="h-7 w-7 shrink-0 text-gold" aria-hidden />
 
-                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-ink">
+                <blockquote className="mt-4 flex-1 whitespace-pre-line text-sm leading-relaxed text-ink">
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
 
                 <figcaption className="mt-6 border-t border-line pt-5">
-                  <Stars count={t.rating} />
+                  {t.rating && <Stars count={t.rating} />}
                   <p className="mt-3 text-sm font-bold text-navy">{t.author}</p>
                   <p className="text-xs text-muted">{t.relation}</p>
                 </figcaption>

@@ -92,9 +92,9 @@ Members left as placeholders render a neutral monogram tile, so the grid never b
 
 ### Replacing the testimonials
 
-`src/lib/testimonials.ts` ships with one genuine quote and five placeholders. Each placeholder carries `placeholder: true`, which renders a visible **PLACEHOLDER** badge in development only. Replace the text and set the flag to `false`.
+`src/lib/testimonials.ts` contains the Academy's original quote and client-supplied reviews from Olivia and Klaudia. Add new reviews here to show them on the testimonials page; the first three also appear on the homepage. Preserve the supplied wording and only add a `rating` when one was provided.
 
-> **Before launch:** all five placeholder testimonials must be replaced with real quotes, and permission obtained — particularly where a student is under eighteen.
+Obtain permission for each published quote, particularly where a student is under eighteen.
 
 ### Answers still to confirm
 
@@ -170,7 +170,7 @@ The crest is at `public/logo.png` (transparent) and `public/logo-solid.jpg` (cre
 - [ ] EmailJS keys added locally **and** in Vercel, with a test enquiry received
 - [ ] EmailJS allowed-domains locked to `testportalva.org`
 - [ ] Real team photos, names and roles added
-- [ ] Five placeholder testimonials replaced with real, permitted quotes
+- [ ] Permission confirmed for all published testimonials
 - [ ] FAQ answers marked `needsConfirming` verified with the Director
 - [ ] Published claims (300+ students, 95% pass rate, 4.9/5) confirmed accurate
 - [ ] Domain connected and HTTPS confirmed

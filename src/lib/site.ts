@@ -20,6 +20,7 @@ export const site = {
 
   email: {
     general: "info@testportalva.org",
+    admin: "admin@testportalva.org",
     director: "olufemi.adebayo@testportalva.org",
   },
 

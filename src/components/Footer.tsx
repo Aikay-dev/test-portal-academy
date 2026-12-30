@@ -71,6 +71,20 @@ export default function Footer() {
             <ul className="mt-4 space-y-4">
               <li>
                 <a
+                  href={`mailto:${site.email.admin}`}
+                  className="flex items-start gap-3 text-sm text-white/70 transition-colors hover:text-white"
+                >
+                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
+                  <span className="min-w-0">
+                    <span className="block text-xs text-white/50">
+                      Enquiries, complaints &amp; reports
+                    </span>
+                    <span className="break-all">{site.email.admin}</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
                   href={`mailto:${site.email.general}`}
                   className="flex items-start gap-3 text-sm text-white/70 transition-colors hover:text-white"
                 >

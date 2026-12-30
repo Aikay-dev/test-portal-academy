@@ -254,11 +254,11 @@ export default function HomePage() {
             <Reveal key={i} delay={i * 0.08}>
               <figure className="flex h-full flex-col rounded-2xl border border-line bg-white p-7 shadow-card">
                 <Quote className="h-7 w-7 text-gold" aria-hidden />
-                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-ink">
+                <blockquote className="mt-4 flex-1 whitespace-pre-line text-sm leading-relaxed text-ink">
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
                 <figcaption className="mt-6 border-t border-line pt-5">
-                  <Stars count={t.rating} />
+                  {t.rating && <Stars count={t.rating} />}
                   <p className="mt-3 text-sm font-bold text-navy">{t.author}</p>
                   <p className="text-xs text-muted">{t.relation}</p>
                 </figcaption>
